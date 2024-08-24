@@ -1,0 +1,1 @@
+[Full chapter list](https://github.com/laqieer/FEHRR/blob/main/include/stageTexts.h)
